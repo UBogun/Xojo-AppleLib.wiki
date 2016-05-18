@@ -1,5 +1,5 @@
 **Inherits from [AppleObject](https://github.com/UBogun/OSXLib/wiki/AppleObject)**  
-**Memory leak check: not yet done.**  
+**Memory leak check: passed.**  
 **Status: completed.**
 
 _This is an implementation of NSNotificationCenter, the class you can use to catch system notifications and forward them to events or custom methods.  
